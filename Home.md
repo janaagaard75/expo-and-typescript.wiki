@@ -22,6 +22,8 @@ Add the following lines to `app.json` under `expo/packagerOpts`.
 "transformer": "node_modules/react-native-typescript-transformer/index.js"
 ```
 
+Don't know why it is necessary to append `/index.js` to the URL, but it has been so since version 19 of Expo.
+
 [The final `app.json`](https://github.com/janaagaard75/expo-and-typescript/blob/master/app.json)
 
 ## 3. Write the App component in TypeScript
