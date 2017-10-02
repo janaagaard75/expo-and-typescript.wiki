@@ -1,5 +1,3 @@
-# Steps required to code in TypeScript
-
 ## 1. Add TypeScript, React Native TypeScript transformer and type definitions
 
 Add TypeScript, type definitions for React and React Native and React Native TypeScript Transformer to the project.
