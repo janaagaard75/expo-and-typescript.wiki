@@ -1,4 +1,4 @@
-# Setting up TypeScript in React Native
+# Setting up Expo and React Native with TypeScript
 
 ## TypeScript
 
