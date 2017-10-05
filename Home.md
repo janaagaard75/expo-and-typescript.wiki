@@ -22,7 +22,8 @@ Configure TypeScript by putting a `tsconfig.json` file in the root of your proje
     "lib": [
       "dom",
       "es2015",
-      "es2016"
+      "es2016",
+      "es2017"
     ],
     "module": "es2015",
     "moduleResolution": "node",
@@ -32,12 +33,10 @@ Configure TypeScript by putting a `tsconfig.json` file in the root of your proje
     "outDir": "build/dist",
     "sourceMap": true,
     "strict": true,
-    "target": "es2015"
+    "target": "es2017"
   },
   "exclude": [
-    "acceptance-tests",
     "build",
-    "jest",
     "node_modules"
   ],
   "types": [
